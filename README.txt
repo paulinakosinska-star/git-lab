@@ -1,1 +1,2 @@
-To jest pierwsza linijka
+st pierwsza linijka
+to jest druga linijka
